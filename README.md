@@ -4,18 +4,19 @@
 Nuclear-grade, zero-dependency local AI runtime unifying deterministic Python AST boundary enforcement, thermal KV-cache slot conditioning, MCP tool-schema stripping, cryptographic audit logging, and reverse-monitor proxying (`127.0.0.1:11435` -> `127.0.0.1:11434`) across **CUDA, ROCm, Metal, and CPU** backends.
 
 ### Nuclear-Grade Safety & Verified Telemetry (`15/15` CI-Verified Tests)
+- **Multi-Agent Stress Showcase (`111 KB`, 50 turns, 12 MCP schemas):** **20.12x** faster latency (`4,944.0 ms` -> `245.7 ms`), **8.95x** prompt-token reduction (`3,938` -> `440` tokens), and **100% invariant recall** where unfiltered local inference overflows.
 - **Tamper-Evident Audit & OOM Defense (`v0.5.3`):** Pre-allocation **1 MB payload circuit breaker** (`HTTP 413` with clean TCP half-close drain) and **SHA-256 hash-chained `audit.jsonl` ledger** (`verify_audit_chain`), validated across **1,000 mixed fuzz/OOM/AST requests on 25 concurrent workers** (`3,837.1 ms`, `0` socket aborts, `1000/1000` valid chain entries).
-- **Adversarial AST & Boundary Enforcement:** Static Python AST walker + canonical SHA-256 state anchoring achieving **10/10 (100%) true-positive exploit blocking** (`eval`, `exec`, `subprocess`, `ctypes`, split-word bypasses) with **0/10 (0%) false positives** on benign code.
-- **Multi-Agent Stress Showcase (`111 KB`, 50 turns, 12 MCP schemas):** **8.95x** prompt-token reduction (`3,938` -> `440` tokens), **20.12x** faster latency (`4,944.0 ms` -> `245.7 ms`), and **100% invariant recall** where unfiltered local inference overflows.
-- **Single-Turn Conditioning & CPU Overhead:** **4.02x** token reduction (`193` -> `48` tokens), **60.66x** wall-clock speedup (`3,736.4 ms` -> `61.6 ms`), and `p50 = 47.6 us` (`p99 = 107.2 us`) pass-through CPU overhead.
+- **Adversarial AST, Recursion & Smuggling Defense:** Static Python AST walker + bounded parser achieving **10/10 (100%) exploit blocking** (`eval`, `exec`, `subprocess`, `ctypes`, split-word bypasses) with **0/10 (0%) false positives**, plus `HTTP 400` rejection on 2,500-level JSON recursion bombs, UTF-16 surrogates, and null-byte smuggling.
+- **Single-Turn Conditioning & CPU Overhead:** **60.66x** wall-clock speedup (`3,736.4 ms` -> `61.6 ms`), **4.02x** token reduction (`193` -> `48` tokens), and `p50 = 47.6 us` (`p99 = 107.9 us`) pass-through CPU overhead.
 
-### Direct Benchmarks & Verification Checks
+### Direct Benchmarks & Verification Checks (Ordered by Impact)
 - [Full Hardware & Systems Benchmarks (BENCHMARKS.md)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/BENCHMARKS.md)
-- [1,000-Request Nuclear Soak & Fuzz Test (
-uclear_soak.py)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/nuclear_soak.py)
-- [Latency, Security Matrix & Concurrency (systems_benchmark.py)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/systems_benchmark.py)
-- [111 KB Multi-Agent Context Showcase (showcase_benchmark.py)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/showcase_benchmark.py)
-- [15-Test Deterministic Verification Gate (erify_suite.ps1)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/verify_suite.ps1)
+- [111 KB Multi-Agent Stress Showcase (showcase_benchmark.py -- 20.12x Speedup, 8.95x Token Drop, 100% Recall)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/showcase_benchmark.py)
+- [1,000-Request Nuclear Soak & SHA-256 Chain (
+uclear_soak.py -- 25 Workers, 0 Drops, 1000/1000 Valid)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/nuclear_soak.py)
+- [Adversarial Chaos & Parser-Breaker Proof (chaos_probe.py -- 2,500-Level Recursion, Surrogate & Null-Byte Blocked)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/chaos_probe.py)
+- [Latency Percentiles, Security Matrix & Concurrency (systems_benchmark.py -- 47.6 us p50, 10/10 AST Blocks)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/systems_benchmark.py)
+- [15-Test Deterministic Verification Suite (erify_suite.ps1)](https://github.com/C-qUR/hopper-secure-ai-suite/blob/main/bin/verify_suite.ps1)
 
 ---
 
