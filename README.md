@@ -1,18 +1,15 @@
 # C-qUR
 
-## Capstone Architecture: [Hopper-Bandpass Pipeline](
-https://github.com/C-qUR
-/hopper-bandpass-pipeline) (`v0.4.0`)
-Deterministic firewall, signal filter, and bidirectional reverse-monitor proxy (`127.0.0.1:11435` -> `127.0.0.1:11434`) uniting both foundational layers below into a live local AI enforcement pipeline.
-- **Bidirectional Guardrails & Python AST Gate:** Enforces Hop-0 prompt conditioning, canonical SHA-256 handoff sealing (`X-Handoff-Seal`), and post-inference AST inspection (`HTTP 400` / `HTTP 422` boundary rejection).
-- **Resilience & Audit Ledger:** HTTP `502` circuit breaker for offline upstreams, thread-safe telemetry (`threading.Lock`), append-only `audit.jsonl` verdict logging, and `10/10` CI-verified tests.
+## Unified Flagship Distribution: [Hopper Secure AI Suite (v0.4.2)](https://github.com/C-qUR/hopper-secure-ai-suite)
+Self-contained, zero-dependency local AI runtime unifying deterministic AST boundary enforcement, thermal KV-cache slot conditioning, MCP tool-schema stripping, and reverse-monitor proxying (`127.0.0.1:11435` -> `127.0.0.1:11434`) into one shippable package across **CUDA, ROCm, Metal, and CPU** backends.
 
-### Foundation Layer 2: [Thermal Bandpass Repeater](
-https://github.com/C-qUR
-/thermal-bandpass-repeater) (`v0.3.0`)
-Zero-dependency Python standard-library Hop-0 thermal bandpass bus adapter preventing multi-agent context rot and token bloat (`54.5%` GPU prompt prefill latency reduction on `qwen2.5-coder:7b`).
+- **Multi-Agent Stress Showcase (`111 KB`, 50 turns, 12 MCP schemas):** **8.95x** prompt-token reduction (`3,938` -> `440` tokens), **2.46x** faster latency, and **100% invariant recall** where unfiltered local inference overflows.
+- **Single-Turn MCP & Filler Conditioning:** **4.02x** prompt-token reduction (`193` -> `48` tokens) and **60.66x** wall-clock speedup (`3,736.4 ms` -> `61.6 ms`).
+- **Systems Overhead & Concurrency:** `p50 = 47.6 us` / `p99 = 107.2 us` CPU overhead, `10/10` adversarial AST blocks (`0%` false positives), and `340.5 req/s` under 20-worker concurrency (`12/12` CI-verified tests).
 
-### Foundation Layer 1: [Hopper Gate & Logic Gate Lab](
-https://github.com/C-qUR
-/hopper-gate)
-Downstream verification harness, boundary-enforced architectural pattern set (`H1-H10`), and thermal graded-confidence routing model (`heat: u8`, `T1-T6`) built on the Blood programming language (`0.0.25-0.28`).
+---
+
+### Underlying Component Architecture
+1. **Layer 3 Capstone -- [Hopper-Bandpass Pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline) (`v0.4.2`):** Bidirectional reverse-monitor proxy, Python AST boundary gate, HTTP `502` circuit breaker, and thread-safe `audit.jsonl` verdict ledger.
+2. **Layer 2 Signal Conditioning -- [Thermal Bandpass Repeater](https://github.com/C-qUR/thermal-bandpass-repeater) (`v0.3.0`):** Zero-dependency thermal slot priority adapter (`54.5%` GPU prompt prefill reduction on `qwen2.5-coder:7b`).
+3. **Layer 1 Static Invariants -- [Hopper Gate & Logic Gate Lab](https://github.com/C-qUR/hopper-gate):** Deterministic boundary enforcement rules and thermal graded-confidence routing model (`heat: u8`, `T1..T6`).
