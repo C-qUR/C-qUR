@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Flagship: [Hopper Secure AI Suite (v1.1.0)](https://github.com/C-qUR/hopper-secure-ai-suite)
+## 1. Flagship: [Hopper Secure AI Suite (v2.0.0 -- Blood Membrane Architecture)](https://github.com/C-qUR/hopper-secure-ai-suite)
 
 A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Thermal Membrane** and bilateral AST Reference Monitor governed by one physical law (`0 <= temperature <= floor(value * 3)`):
 * **Universal Zero-Config MCP Sheath:** Classifies *any* current or unseen MCP server tool (Hopper Gate, Blender, Filesystem, Unreal, CAD, SQL) into 4 capability bands (`0` Read -> `1` Verify -> `2` Mutate -> `3` Exec/Delete) and caps active schemas via prompt-resonance ranking (`MAX_ACTIVE_TOOLS = 12`) to protect 16 GB consumer GPU KV-caches.
@@ -15,7 +15,7 @@ A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Therma
 
 ---
 
-## 2. Six-Element Adversarial & Concurrency Scorecard (`28/28` CI-Verified Unit Tests)
+## 2. Six-Element Adversarial & Concurrency Scorecard (`30/30` CI-Verified Unit Tests)
 
 | Stress Medium | Measured Telemetry | Guarantee |
 | :--- | :--- | :--- |
@@ -29,6 +29,6 @@ A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Therma
 
 ## 3. Repository Ecosystem (Ordered by System Impact)
 
-1. **[hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite)** -- Unified production distribution (`28/28` tests): Universal MCP Thermal Membrane (`proxy.py`), transactional MCP bridge (`mcp_bridge.py`), `gate.Cell`/`Journal`, and 6-Element adversarial gauntlets.
-2. **[hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline)** -- Standalone sub-20us thermal KV-cache bandpass repeater and bilateral wire reference monitor (`26/26` tests).
+1. **[hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite)** -- Unified production distribution (`30/30` tests): Universal MCP Thermal Membrane (`proxy.py`), transactional MCP bridge (`mcp_bridge.py`), `gate.Cell`/`Journal`, and 6-Element adversarial gauntlets.
+2. **[hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline)** -- Standalone sub-20us thermal KV-cache bandpass repeater and bilateral wire reference monitor (`28/28` tests).
 3. **[hopper-gate](https://github.com/C-qUR/hopper-gate)** -- Deterministic phase-gated execution contracts (`package.blood`, `core_cell.blood`, `INTERFACES.md`) and H1/H10 static boundary verification lab.
