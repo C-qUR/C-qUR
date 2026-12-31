@@ -4,9 +4,9 @@
 Nuclear-grade, zero-dependency local AI runtime unifying deterministic Python AST boundary enforcement, thermal KV-cache slot conditioning, MCP tool-schema stripping, cryptographic audit logging, and reverse-monitor proxying (`127.0.0.1:11435` -> `127.0.0.1:11434`) across **CUDA, ROCm, Metal, and CPU** backends.
 
 ### Nuclear-Grade Safety & Verified Telemetry (`15/15` CI-Verified Tests)
-- **Tamper-Evident Audit & OOM Defense (`v0.5.3`):** Pre-allocation **1 MB payload circuit breaker** (`HTTP 413` with clean TCP half-close drain) and **SHA-256 hash-chained `audit.jsonl` ledger** (`verify_audit_chain`), validated across **1,000 mixed fuzz/OOM/AST requests on 25 concurrent workers** (`3,865.7 ms`, `0` socket aborts, `1000/1000` valid chain entries).
+- **Tamper-Evident Audit & OOM Defense (`v0.5.3`):** Pre-allocation **1 MB payload circuit breaker** (`HTTP 413` with clean TCP half-close drain) and **SHA-256 hash-chained `audit.jsonl` ledger** (`verify_audit_chain`), validated across **1,000 mixed fuzz/OOM/AST requests on 25 concurrent workers** (`3,837.1 ms`, `0` socket aborts, `1000/1000` valid chain entries).
 - **Adversarial AST & Boundary Enforcement:** Static Python AST walker + canonical SHA-256 state anchoring achieving **10/10 (100%) true-positive exploit blocking** (`eval`, `exec`, `subprocess`, `ctypes`, split-word bypasses) with **0/10 (0%) false positives** on benign code.
-- **Multi-Agent Stress Showcase (`111 KB`, 50 turns, 12 MCP schemas):** **8.95x** prompt-token reduction (`3,938` -> `440` tokens), **2.46x** faster latency, and **100% invariant recall** where unfiltered local inference overflows.
+- **Multi-Agent Stress Showcase (`111 KB`, 50 turns, 12 MCP schemas):** **8.95x** prompt-token reduction (`3,938` -> `440` tokens), **20.12x** faster latency (`4,944.0 ms` -> `245.7 ms`), and **100% invariant recall** where unfiltered local inference overflows.
 - **Single-Turn Conditioning & CPU Overhead:** **4.02x** token reduction (`193` -> `48` tokens), **60.66x** wall-clock speedup (`3,736.4 ms` -> `61.6 ms`), and `p50 = 47.6 us` (`p99 = 107.2 us`) pass-through CPU overhead.
 
 ### Direct Benchmarks & Verification Checks
