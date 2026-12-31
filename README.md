@@ -1,7 +1,7 @@
 <!-- HOPPER-ARCH-START -->
 ### Foundational Local AI Infrastructure
 
-I designed deterministic, zero-dependency control layers for local AI execution—anchored by the **Hopper Secure AI Suite** (`hopper-gate`, `thermal-bandpass-repeater`, and `hopper-bandpass-pipeline`).
+I designed deterministic, zero-dependency control layers for local AI executionâ€”anchored by the **Hopper Secure AI Suite** (`hopper-gate`, `thermal-bandpass-repeater`, and `hopper-bandpass-pipeline`).
 
 Rather than bolting security and memory management onto individual clients, my architecture sits natively on the local loopback boundary (`127.0.0.1`) as foundational infrastructure:
 
@@ -16,7 +16,7 @@ Rather than bolting security and memory management onto individual clients, my a
 ## Unified Flagship Distribution: [Hopper Secure AI Suite (v1.0.0)](https://github.com/C-qUR/hopper-secure-ai-suite)
 Production-hardened, zero-dependency local AI runtime unifying bidirectional Python AST boundary enforcement, thermal KV-cache slot conditioning, MCP tool-schema stripping, self-healing SHA-256 audit logging, and reverse-monitor proxying (`127.0.0.1:11435` -> `127.0.0.1:11434`) across **CUDA, ROCm, Metal, and CPU** backends.
 
-### Flagship Stress, Security & Stability Telemetry (`19/19` CI-Verified Tests)
+### Flagship Stress, Security & Stability Telemetry (`21/21` CI-Verified Tests)
 - **2,500-Request Doomsday Gauntlet & Power-Loss Self-Heal (`v1.0.0`):** Survived **2,500 simultaneous multi-vector requests across 50 threads (`200.4 req/s`, `0` dropped sockets)** (`313` clean `HTTP 200`, `1,562` `HTTP 400` AST/dunder/decoy-fence/recursion/surrogate/null-byte blocks, `313` `HTTP 413` OOM memory-bomb blocks, `312` `HTTP 422` post-inference blocks) plus automatic quarantine and `SHA-256` genesis recovery after mid-flight disk corruption.
 - **Multi-Agent Stress Showcase (`111 KB`, 50 turns, 12 MCP schemas):** **20.12x** faster latency (`4,944.0 ms` -> `245.7 ms`), **8.95x** prompt-token reduction (`3,938` -> `440` tokens), and **100% invariant recall** where unfiltered local inference overflows.
 - **Long-Uptime Runtime & Zero-Admin Lifecycle:** `O(1)` tail-hash caching, automatic 5 MB log rotation, 15s Slowloris socket timeouts, and one-click `install` / `start` / `reset` / `stop` / `complete_wipe_uninstall` scripts.
