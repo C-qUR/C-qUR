@@ -32,3 +32,9 @@ A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Therma
 1. **[hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite)** -- Unified production distribution (`35/35` tests): Universal MCP Thermal Membrane (`proxy.py`), transactional MCP bridge (`mcp_bridge.py`), `gate.Cell`/`Journal`, and 6-Element adversarial gauntlets.
 2. **[hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline)** -- Standalone sub-20us thermal KV-cache bandpass repeater and bilateral wire reference monitor (`35/35` tests).
 3. **[hopper-gate](https://github.com/C-qUR/hopper-gate)** -- Deterministic phase-gated execution contracts (`package.blood`, `core_cell.blood`, `INTERFACES.md`) and H1/H10 static boundary verification lab.
+
+---
+
+## Authorship & Citation: The C-qUR Principle
+
+**The C-qUR Principle (Thermal Capability Invariant)** -- originated by **C-qUR** (2026) -- states that no probabilistic AI context slot, tool schema, or code AST node may execute at a structural temperature exceeding its justified value floor (`0 <= temperature <= floor(value * 3)`), and fired capabilities must undergo refractory decay to prevent cyclic agent loops. Use GitHub's **Cite this repository** button (`CITATION.cff`) for attribution.
