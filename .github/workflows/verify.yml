@@ -1,0 +1,19 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Strict 7-Bit ASCII and Metrics Gate
+        run: |
+          python -c "import pathlib, sys; bad=[str(p) for p in pathlib.Path('.').rglob('*') if p.is_file() and '.git' not in p.parts and (0 in p.read_bytes() or any(b>127 for b in p.read_bytes()))]; sys.exit(bad) if bad else print('OK')"
