@@ -1,15 +1,9 @@
-# Engineering & Creative Systems Portfolio
-**Location:** United States - Remote, Central Time | **GitHub:** [github.com/C-qUR](https://github.com/C-qUR)
-**Target Roles:** AI Evaluation & Model QA | QA Automation / SDET | Systems & Developer Tooling
+# C-qUR
 
-## Featured Project
-- **[Hopper Gate & Logic Gate Lab](https://github.com/C-qUR/hopper-gate)** — Downstream verification harness, boundary-enforced architecture (H1–H10), and thermal graded-confidence model (T1–T6) with automated CI/CD integrity gates.
+## Research & Implementation: [Hopper Gate & Logic Gate Lab](https://github.com/C-qUR/hopper-gate)
+Downstream verification harness, boundary-enforced architectural pattern set (`H1–H10`), and thermal graded-confidence model (`heat: u8`, `T1–T6`) built on the Blood programming language (`0.0.25–0.28`).
 
-## Trajectory & Methodology Map
-| Phase | Domain | Direction | Methods & Architecture | Outcome |
-| :--- | :--- | :--- | :--- | :--- |
-| 1. Visual Identity & Rig | 3D Modeling | Custom VRM cyber-Aztec skull avatar & SonnyMask | Blender 5.3, 23 morph targets, 41,736 verts, inertia physics | Articulated VRM & GLB assets |
-| 2. Speech & Gaze Tuning | Web 3D & Kinematics | Real-time lip-sync & natural gaze across 16:9 | Three.js, OneEuroFilter, 1.55x head gain, coarticulation | Zero-clipping, NaN-free rig |
-| 3. Native Migration | C++20 & DirectX 12 | Native high-performance desktop rendering engine | C++20, DirectX 12, cgltf.h, rig_solver.h, SM 6.0 HLSL PBR | Compiled StretchDX12.exe |
-| 4. Verification Gates | Defensive QA | Pre-flight gates to block silent regressions | 15 deterministic audit gates, 14.441 mm tolerance checks | 15/15 gates passed (jitter: 0) |
-| 5. AI & Repo Governance | AI Eval & CI/CD | Deterministic integrity & boundary checks (`hopper-gate`) | GitHub Actions CI, static/zero-binary gates, least-privilege | All-green CI on `hopper-gate` |
+### Implemented Architecture & Iterations
+- **Boundary Enforcement (`H1–H10`):** Deterministic structural invariants and static boundary checks across `.blood`, `.ps1`, and `.py` artifacts.
+- **Thermal Priority Routing (`T1–T6`):** Graded-confidence routing model (`heat: u8`) governing verification state transitions and promotion thresholds.
+- **Automated Verification Pipeline:** End-to-end parsing (`parse-all.ps1`), evaluation scoring (`eval-score.ps1`), dry-run promotion (`auto-promote.ps1`), and zero-binary GitHub Actions CI (`verify.yml`).
