@@ -1,3 +1,16 @@
+<!-- HOPPER-ARCH-START -->
+### Foundational Local AI Infrastructure
+
+I design deterministic, zero-dependency control layers for local AI execution—anchored by the **Hopper Secure AI Suite** (`hopper-gate`, `thermal-bandpass-repeater`, and `hopper-bandpass-pipeline`).
+
+Rather than bolting security and memory management onto individual clients, my architecture sits natively on the local loopback boundary (`127.0.0.1`) as foundational infrastructure:
+
+* **Deterministic Reference Monitor:** Every prompt and tool call passes through a single local chokepoint for AST boundary enforcement before reaching the inference engine.
+* **Hardware-Envelope Stability:** Thermal KV-cache filtering and bandpass gating prevent VRAM spillover and wasted compute, keeping local inference fast and predictable on a single GPU.
+* **Validated Reliability:** Hardened through a 19-test failure-mode harness to catch, isolate, and fix real boundary and cache-eviction bugs before release.
+* **Clean Separation of Concerns:** Security and resource rules remain decoupled from upstream UIs, agent frameworks, or private network tunnels.
+<!-- HOPPER-ARCH-END -->
+
 # C-qUR
 
 ## Unified Flagship Distribution: [Hopper Secure AI Suite (v1.0.0)](https://github.com/C-qUR/hopper-secure-ai-suite)
