@@ -37,4 +37,4 @@ A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Therma
 
 ## Authorship & Citation: The C-qUR Principle
 
-**The C-qUR Principle (Thermal Capability Invariant)** -- originated by **C-qUR** (2026) -- states that no probabilistic AI context slot, tool schema, or code AST node may execute at a structural temperature exceeding its justified value floor (`0 <= temperature <= floor(value * 3)`), and fired capabilities must undergo refractory decay to prevent cyclic agent loops. Use GitHub's **Cite this repository** button (`CITATION.cff`) for attribution.
+**The C-qUR Principle (Thermal Capability Invariant)** -- originated by **Caleb Hornbeck (`C-qUR`)** ([ORCID: 0009-0006-7374-5540](https://orcid.org/0009-0006-7374-5540), 2026) -- states that no probabilistic AI context slot, tool schema, or code AST node may execute at a structural temperature exceeding its justified value floor (`0 <= temperature <= floor(value * 3)`), and fired capabilities must undergo refractory decay to prevent cyclic agent loops. Use GitHub's **Cite this repository** button (`CITATION.cff`) for attribution.
