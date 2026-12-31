@@ -15,7 +15,7 @@ A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Therma
 
 ---
 
-## 2. Six-Element Adversarial & Concurrency Scorecard (`30/30` CI-Verified Unit Tests)
+## 2. Six-Element Adversarial & Concurrency Scorecard (`32/32` CI-Verified Unit Tests)
 
 | Stress Medium | Measured Telemetry | Guarantee |
 | :--- | :--- | :--- |
@@ -29,6 +29,6 @@ A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Therma
 
 ## 3. Repository Ecosystem (Ordered by System Impact)
 
-1. **[hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite)** -- Unified production distribution (`30/30` tests): Universal MCP Thermal Membrane (`proxy.py`), transactional MCP bridge (`mcp_bridge.py`), `gate.Cell`/`Journal`, and 6-Element adversarial gauntlets.
-2. **[hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline)** -- Standalone sub-20us thermal KV-cache bandpass repeater and bilateral wire reference monitor (`28/28` tests).
+1. **[hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite)** -- Unified production distribution (`32/32` tests): Universal MCP Thermal Membrane (`proxy.py`), transactional MCP bridge (`mcp_bridge.py`), `gate.Cell`/`Journal`, and 6-Element adversarial gauntlets.
+2. **[hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline)** -- Standalone sub-20us thermal KV-cache bandpass repeater and bilateral wire reference monitor (`32/32` tests).
 3. **[hopper-gate](https://github.com/C-qUR/hopper-gate)** -- Deterministic phase-gated execution contracts (`package.blood`, `core_cell.blood`, `INTERFACES.md`) and H1/H10 static boundary verification lab.
