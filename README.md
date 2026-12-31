@@ -1,7 +1,7 @@
 <!-- HOPPER-ARCH-START -->
 ### Foundational Local AI Infrastructure
 
-I design deterministic, zero-dependency control layers for local AI execution—anchored by the **Hopper Secure AI Suite** (`hopper-gate`, `thermal-bandpass-repeater`, and `hopper-bandpass-pipeline`).
+I designed deterministic, zero-dependency control layers for local AI execution—anchored by the **Hopper Secure AI Suite** (`hopper-gate`, `thermal-bandpass-repeater`, and `hopper-bandpass-pipeline`).
 
 Rather than bolting security and memory management onto individual clients, my architecture sits natively on the local loopback boundary (`127.0.0.1`) as foundational infrastructure:
 
