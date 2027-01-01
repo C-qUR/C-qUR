@@ -1,40 +1,29 @@
 # C-qUR
 
-[![C-qUR](https://github.com/C-qUR/C-qUR/actions/workflows/verify.yml/badge.svg)](https://github.com/C-qUR/C-qUR/actions/workflows/verify.yml) [![hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite/actions/workflows/verify.yml/badge.svg)](https://github.com/C-qUR/hopper-secure-ai-suite/actions/workflows/verify.yml) [![hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline/actions/workflows/verify.yml/badge.svg)](https://github.com/C-qUR/hopper-bandpass-pipeline/actions/workflows/verify.yml) [![hopper-gate](https://github.com/C-qUR/hopper-gate/actions/workflows/verify.yml/badge.svg)](https://github.com/C-qUR/hopper-gate/actions/workflows/verify.yml)
+**PyPI:** `pypi.org/project/cqur-lang` | **GitHub:** `https://github.com` | **License:** MIT
 
-**Deterministic, zero-dependency security and thermal signal-conditioning infrastructure for local AI and Model Context Protocol (MCP) systems.**
-
----
-
-## 1. Flagship: [Hopper Secure AI Suite (v2.0.0 -- Blood Membrane Architecture)](https://github.com/C-qUR/hopper-secure-ai-suite)
-
-A **`~17.5 us`**, pure-stdlib (`0` external dependencies) **Universal MCP Thermal Membrane** and bilateral AST Reference Monitor governed by one physical law (`0 <= temperature <= floor(value * 3)`):
-* **Universal Zero-Config MCP Sheath:** Classifies *any* current or unseen MCP server tool (Hopper Gate, Blender, Filesystem, Unreal, CAD, SQL) into 4 capability bands (`0` Read -> `1` Verify -> `2` Mutate -> `3` Exec/Delete) and caps active schemas via prompt-resonance ranking (`MAX_ACTIVE_TOOLS = 12`) to protect 16 GB consumer GPU KV-caches.
-* **Zero-Blacklist AST Structural Passband:** Enforces a default-closed `PURE_MODULES` (`temp=1`) and `PURE_DUNDERS` (`temp=0`) passband; unlisted modules (`pty`, `urllib`, `os`), reflection dunders (`__class__`, `__base__`), and stack-frame escapes (`gi_frame`, `f_builtins`) hit `temp=4` (unreachable) at both Hop-0 and Hop-1.
-* **Stateless Refractory Anti-Loop & `O(1)` Compiler Rollback:** Fired tool slots cool out (`heat: 85 -> 15`) with marginal value decay (`val / (1 + calls)`), while writes execute inside `gate.Cell` + `gate.Journal` with automatic **`O(1)` rollback** on failed `.blood` compiler gates.
+Deterministic, zero-dependency capability policy compilation and runtime governance for AI agents and Model Context Protocol (MCP) systems.
 
 ---
 
-## 2. Six-Element Adversarial & Concurrency Scorecard (`35/35` CI-Verified Unit Tests)
+## 1. Flagship: `C-qUR/cqur-lang` (v0.9.2 -- Deterministic AI Firewall)
 
-| Stress Medium | Measured Telemetry | Guarantee |
-| :--- | :--- | :--- |
-| **Fire (`doomsday_gauntlet.py`)** | **`2,500` concurrent reqs (`50` threads) @ `200.2 req/s`, `0` drops** + power-loss `audit.jsonl` self-heal | High-load concurrency stability and crash-proof startup recovery |
-| **Wind (`elemental_gauntlet.py`)** | **`500` property-fuzzed AST/Unicode/MCP mutations -> `0` crashes, `0` policy leaks** | Total input resilience under randomized mutation entropy |
-| **Void (`elemental_gauntlet.py`)** | **`4/4` Byzantine upstream LLM escapes blocked at Hop-1 (`HTTP 422`)** | Zero trust in upstream model responses or tool arguments |
-| **Ice (`elemental_gauntlet.py`)** | **`25` commit/`O(1)`-rollback fault cycles + `100x` bit-identical SHA-256 handoff seals** | Atomic disk integrity and deterministic bus serialization |
-| **Earth & Water (`chaos_probe.py`)** | **Mid-body TCP hangup recovery + 2,500-deep JSON bomb & UTF-16 surrogate blocks (`HTTP 400`)** | Wire-level socket and parser boundary enforcement |
+A **zero-dependency `.cqur` Capability Policy Language**, static invariant verifier (`H-01`–`H-05`), and dual-target compiler (**232.58 ns** C23 native / **47.15 µs** MCP stdio proxy) that acts as a physical circuit breaker for AI agents.
+
+* **Install in 1 Command:** `pip install cqur-lang` or `cqurc --auto-guard` to wrap Claude Desktop, Cursor, or AnythingLLM MCP servers.
+* **Static Safety Proofs (`H-01`–`H-05`):** Default-deny capability tables, canonical root path confinement (`realpath` + `commonpath`), refractory caps, and `SHA-256` receipt attestation.
+* **Enterprise Control Plane:** Signed fleet policy bundles (`HMAC-SHA256`), ticketed expiring break-glass elevation (`INC-*`), and centralized Fleet Compliance Console (`caleb@cqur.io`).
 
 ---
 
-## 3. Repository Ecosystem (Ordered by System Impact)
+## 2. Repository Ecosystem
 
-1. **[hopper-secure-ai-suite](https://github.com/C-qUR/hopper-secure-ai-suite)** -- Unified production distribution (`35/35` tests): Universal MCP Thermal Membrane (`proxy.py`), transactional MCP bridge (`mcp_bridge.py`), `gate.Cell`/`Journal`, and 6-Element adversarial gauntlets.
-2. **[hopper-bandpass-pipeline](https://github.com/C-qUR/hopper-bandpass-pipeline)** -- Standalone sub-20us thermal KV-cache bandpass repeater and bilateral wire reference monitor (`35/35` tests).
-3. **[hopper-gate](https://github.com/C-qUR/hopper-gate)** -- Deterministic phase-gated execution contracts (`package.blood`, `core_cell.blood`, `INTERFACES.md`) and H1/H10 static boundary verification lab.
+1. **`C-qUR/cqur-lang`** — Open-core `.cqur` compiler, static verifier (`H-01`–`H-05`), C23 codegen, MCP stdio firewall proxy, and `--auto-guard` live on PyPI (38/38 tests).
+2. **`C-qUR/cqur-enterprise`** *(Private Commercial)* — Signed fleet policy bundles, ticketed break-glass elevation, and SQLite Fleet Compliance Console.
+3. **`C-qUR/hopper-secure-ai-suite`** — Thermal membrane and AST reference monitor research suite.
 
 ---
 
-## Authorship & Citation: The C-qUR Principle
+## Authorship & Citation
 
-**The C-qUR Principle (Thermal Capability Invariant)** -- originated by **Caleb Hornback (`C-qUR`)** ([ORCID: 0009-0006-7374-5540](https://orcid.org/0009-0006-7374-5540), 2026) -- states that no probabilistic AI context slot, tool schema, or code AST node may execute at a structural temperature exceeding its justified value floor (`0 <= temperature <= floor(value * 3)`), and fired capabilities must undergo refractory decay to prevent cyclic agent loops. Use GitHub's **Cite this repository** button (`CITATION.cff`) for attribution.
+The C-qUR Principle and `cqur-lang` are originated by **Caleb Hornback** (`C-qUR` / ORCID: `0009-0006-7374-5540`). For enterprise pilots, security audits, or licensing, contact `caleb@cqur.io`.
